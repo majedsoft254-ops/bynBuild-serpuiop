@@ -1,0 +1,8 @@
+name = "majed-hasabati-license"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "majed-hasabati-licenses"
+database_id = "90ded4cb-da4a-4fa0-83d3-f2ba625872ff"
